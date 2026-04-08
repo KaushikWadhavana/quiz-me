@@ -79,8 +79,4 @@ This application enables users to test and improve their knowledge through struc
 
 ---
 
-## ⭐ Contribution
 
-Contributions, suggestions, and improvements are welcome.
-
----
