@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "670960506413",
+    "project_id": "quizeme-8a8b4",
+    "storage_bucket": "quizeme-8a8b4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670960506413:android:e12d1d437ad2e2cb514aa4",
+        "android_client_info": {
+          "package_name": "com.example.quizeme"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670960506413-ggstas04s3191vulh2co0hnr2dsoi7sb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIutO0as9cgptpCS2oCDmAeTMToZ2mkHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670960506413-ggstas04s3191vulh2co0hnr2dsoi7sb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="option_1" type="id" />
+    <item name="opti" type="id" />
+    <item name="option_2" type="id" />
+    <item name="option_3" type="id" />
+    <item name="option_4" type="id" />
+    <item name="nextBtn" type="id" />
+    <item name="quizBtn" type="id" />
+    <item name="imageView5" type="id" />
+</resources>
